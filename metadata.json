@@ -1,0 +1,6 @@
+{
+  "name": "Local Service Quote & Instant Estimate Calculator",
+  "description": "White-label local service quote calculator and instant ballpark estimate wizard built for CreativeTech.Studio with JSON presets, webhook lead capture, license checks, and embed snippets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
